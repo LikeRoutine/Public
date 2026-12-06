@@ -4772,6 +4772,9 @@ DOMAIN-SUFFIX,bybit-global.com,Global
 DOMAIN-SUFFIX,bybit.biz,Global
 DOMAIN-SUFFIX,bybit.cloud,Global
 DOMAIN-SUFFIX,bybit.com,Global
+DOMAIN-SUFFIX,bybit.eu,Global
+DOMAIN-SUFFIX,bybit.kz,Global
+DOMAIN-SUFFIX,bybit.org,Global
 DOMAIN-SUFFIX,bybitglobal.com,Global
 DOMAIN-SUFFIX,bycbe.com,Global
 DOMAIN-SUFFIX,bycsi.com,Global
@@ -8789,7 +8792,9 @@ DOMAIN-SUFFIX,fetishshrine.com,Global
 DOMAIN-SUFFIX,fetlife.com,Global
 DOMAIN-SUFFIX,ff.im,Global
 DOMAIN-SUFFIX,ffacebook.com,Global
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,Global
 DOMAIN-SUFFIX,ffddff.com,Global
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de,Global
 DOMAIN-SUFFIX,fffdm.com,Global
 DOMAIN-SUFFIX,fffucked.com,Global
 DOMAIN-SUFFIX,fflick.com,Global
@@ -24978,6 +24983,7 @@ DOMAIN-SUFFIX,wsjmediakit.com,Global
 DOMAIN-SUFFIX,wsjplus.com,Global
 DOMAIN-SUFFIX,wsjshop.com,Global
 DOMAIN-SUFFIX,wsjwine.com,Global
+DOMAIN-SUFFIX,wsot2022.com,Global
 DOMAIN-SUFFIX,wtfpass.com,Global
 DOMAIN-SUFFIX,wtfpeople.com,Global
 DOMAIN-SUFFIX,wtmobile.com,Global
