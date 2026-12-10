@@ -17067,7 +17067,6 @@ DOMAIN-SUFFIX,ntp.se,Global
 DOMAIN-SUFFIX,ntp.t.ring.gr.jp,Global
 DOMAIN-SUFFIX,ntp.tohoku.ac.jp,Global
 DOMAIN-SUFFIX,ntp.tut.ac.jp,Global
-DOMAIN-SUFFIX,ntp.ufe.cz,Global
 DOMAIN-SUFFIX,ntp0.ring.gr.jp,Global
 DOMAIN-SUFFIX,ntp1.jst.mfeed.ad.jp,Global
 DOMAIN-SUFFIX,ntp1.plala.or.jp,Global
@@ -19283,6 +19282,8 @@ DOMAIN-SUFFIX,qwant.com,Global
 DOMAIN-SUFFIX,qwant.de,Global
 DOMAIN-SUFFIX,qwant.fr,Global
 DOMAIN-SUFFIX,qwant.it,Global
+DOMAIN-SUFFIX,qwen.ai,Global
+DOMAIN-SUFFIX,qwenlm.ai,Global
 DOMAIN-SUFFIX,qysg.cc,Global
 DOMAIN-SUFFIX,qysg7.buzz,Global
 DOMAIN-SUFFIX,qysg8.buzz,Global
@@ -22496,7 +22497,6 @@ DOMAIN-SUFFIX,timdir.com,Global
 DOMAIN-SUFFIX,time-messenger.ru,Global
 DOMAIN-SUFFIX,time.com,Global
 DOMAIN-SUFFIX,time.gov,Global
-DOMAIN-SUFFIX,time.nrc.ca,Global
 DOMAIN-SUFFIX,timefxapp.com,Global
 DOMAIN-SUFFIX,timelinestoryteller.com,Global
 DOMAIN-SUFFIX,timerbank.ru,Global
