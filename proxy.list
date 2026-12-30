@@ -925,10 +925,13 @@ DOMAIN-SUFFIX,adpl.org.hk,Global
 DOMAIN-SUFFIX,adporn.cc,Global
 DOMAIN-SUFFIX,adpornu.xyz,Global
 DOMAIN-SUFFIX,ads-api.duolingo.com,Global
+DOMAIN-SUFFIX,ads-api.tiktok.com,Global
 DOMAIN-SUFFIX,ads-pixiv.net,Global
+DOMAIN-SUFFIX,ads-sg.tiktok.com,Global
 DOMAIN-SUFFIX,ads-twitter.com,Global
 DOMAIN-SUFFIX,ads-twitter.com,Global
 DOMAIN-SUFFIX,ads.sber.ru,Global
+DOMAIN-SUFFIX,ads.tiktok.com,Global
 DOMAIN-SUFFIX,ads.viqeo.tv,Global
 DOMAIN-SUFFIX,ads.yahoo.com,Global
 DOMAIN-SUFFIX,ads.yandex.ru,Global
@@ -1742,6 +1745,7 @@ DOMAIN-SUFFIX,analscreen.com,Global
 DOMAIN-SUFFIX,analtime.org,Global
 DOMAIN-SUFFIX,analvids.com,Global
 DOMAIN-SUFFIX,analytics-alv.google.com,Global
+DOMAIN-SUFFIX,analytics-sg.tiktok.com,Global
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com,Global
 DOMAIN-SUFFIX,analytics.facebook.com,Global
 DOMAIN-SUFFIX,analytics.tiktok.com,Global
@@ -2253,6 +2257,7 @@ DOMAIN-SUFFIX,applexpo.net,Global
 DOMAIN-SUFFIX,applezh.com,Global
 DOMAIN-SUFFIX,applf.com,Global
 DOMAIN-SUFFIX,applfe.com,Global
+DOMAIN-SUFFIX,applicationinsights.azure.com,Global
 DOMAIN-SUFFIX,applicationinsights.io,Global
 DOMAIN-SUFFIX,applicationinsights.net,Global
 DOMAIN-SUFFIX,applle.com,Global
@@ -12462,7 +12467,6 @@ DOMAIN-SUFFIX,imtagram.com,Global
 DOMAIN-SUFFIX,imtintl.com,Global
 DOMAIN-SUFFIX,imzog.com,Global
 DOMAIN-SUFFIX,in-bank.ru,Global
-DOMAIN-SUFFIX,in.applicationinsights.azure.com,Global
 DOMAIN-SUFFIX,inaporn.com,Global
 DOMAIN-SUFFIX,inasian.club,Global
 DOMAIN-SUFFIX,inbox.ru,Global
@@ -12625,6 +12629,7 @@ DOMAIN-SUFFIX,instgram.com,Global
 DOMAIN-SUFFIX,institut-tibetain.org,Global
 DOMAIN-SUFFIX,instituteofwar.org,Global
 DOMAIN-SUFFIX,insuyo.xyz,Global
+DOMAIN-SUFFIX,int-azure-api.net,Global
 DOMAIN-SUFFIX,intagram.com,Global
 DOMAIN-SUFFIX,intagrm.com,Global
 DOMAIN-SUFFIX,intc.com,Global
@@ -16494,6 +16499,7 @@ DOMAIN-SUFFIX,namethatporn.com,Global
 DOMAIN-SUFFIX,namethatpornad.com,Global
 DOMAIN-SUFFIX,namu.wiki,Global
 DOMAIN-SUFFIX,nan-net.com,Global
+DOMAIN-SUFFIX,nano.org,Global
 DOMAIN-SUFFIX,nanopool.org,Global
 DOMAIN-SUFFIX,nantobank.co.jp,Global
 DOMAIN-SUFFIX,nanyang.com,Global
@@ -19796,6 +19802,7 @@ DOMAIN-SUFFIX,regex101.com,Global
 DOMAIN-SUFFIX,regiongold.com,Global
 DOMAIN-SUFFIX,registerhulu.com,Global
 DOMAIN-SUFFIX,registeridm.com,Global
+DOMAIN-SUFFIX,regprivate.ru,Global
 DOMAIN-SUFFIX,reiporno.com,Global
 DOMAIN-SUFFIX,relap.mail.ru,Global
 DOMAIN-SUFFIX,relateiq.com,Global
@@ -21700,6 +21707,7 @@ DOMAIN-SUFFIX,starlink.com,Global
 DOMAIN-SUFFIX,starott.com,Global
 DOMAIN-SUFFIX,starp2p.com,Global
 DOMAIN-SUFFIX,starplus.com,Global
+DOMAIN-SUFFIX,starrails.com,Global
 DOMAIN-SUFFIX,starship-ent.com,Global
 DOMAIN-SUFFIX,starsze.icu,Global
 DOMAIN-SUFFIX,start.com,Global
@@ -23603,6 +23611,7 @@ DOMAIN-SUFFIX,ustream.tv,Global
 DOMAIN-SUFFIX,usvimosquito.com,Global
 DOMAIN-SUFFIX,usvimosquitoproject.com,Global
 DOMAIN-SUFFIX,utdstc.com,Global
+DOMAIN-SUFFIX,utopia.cool,Global
 DOMAIN-SUFFIX,utopianpal.com,Global
 DOMAIN-SUFFIX,uug22.com,Global
 DOMAIN-SUFFIX,uug23.com,Global
@@ -24321,6 +24330,7 @@ DOMAIN-SUFFIX,vmwsalesrewards.com,Global
 DOMAIN-SUFFIX,vmwservices.com,Global
 DOMAIN-SUFFIX,vmwxw.com,Global
 DOMAIN-SUFFIX,vnanchoi.ca,Global
+DOMAIN-SUFFIX,vneshtbank.ru,Global
 DOMAIN-SUFFIX,vnet.link,Global
 DOMAIN-SUFFIX,vnware.net,Global
 DOMAIN-SUFFIX,voa.gov,Global
@@ -25085,6 +25095,7 @@ DOMAIN-SUFFIX,wilsoncenter.org,Global
 DOMAIN-SUFFIX,wimpmusic.com,Global
 DOMAIN-SUFFIX,windows,Global
 DOMAIN-SUFFIX,windows-int.net,Global
+DOMAIN-SUFFIX,windows-ppe.net,Global
 DOMAIN-SUFFIX,windows.com,Global
 DOMAIN-SUFFIX,windows.net,Global
 DOMAIN-SUFFIX,windows.nl,Global
